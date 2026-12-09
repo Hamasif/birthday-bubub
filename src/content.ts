@@ -17,6 +17,8 @@ export const config = {
     subtitle: "I love u more more ❤",
     units: { days: "HARI", hours: "JAM", minutes: "MENIT", seconds: "DETIK" },
     // Tombol ini otomatis muncul/aktif saat countdown habis.
+    // Catatan yang muncul ketika countdown sudah habis.
+    note: "Hari ini hari spesialmu ✨",
     openButton: "• OPEN HER GIFT 🎁 •",
     waitingText: "Masih sabar ya... jangan dibuka sebelum waktunya 🤫",
     // SEMENTARA: true = tombol langsung aktif tanpa tunggu countdown (buat cek-cek).
